@@ -1,0 +1,4 @@
+networkx>=3.0
+streamlit>=1.69,<2
+plotly>=5.20
+pandas>=2.0
